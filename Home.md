@@ -1,6 +1,6 @@
 Welcome to the zhihu wiki!
 需求分析报告
-                                      ——软工1803王悦炜
+
 
 目录：
 软件现状
